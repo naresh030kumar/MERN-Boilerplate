@@ -1,0 +1,185 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500&display=swap");
+@import "tailwindcss";
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-body);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+@theme {
+
+  /* primary-colors */
+  --color-oxford-by-night: #071727;
+  --color-midnight-ocean: #0E2E4E;
+  --color-mermaid-blues: #154575;
+  --color-hyper-blue: #1C5C9C;
+  --color-matt-blue: #2373C3;
+  --color-magical-merlin: #388ADC;
+  --color-windjammer: #5FA1E3;
+  --color-electric-eel: #86B8E9;
+  --color-andromeda-blue: #ADCFF0;
+  --color-new-heights: #D4E6F7;
+
+  /* Secondary-colors */
+--color-nightmare: #09251E;
+--color-tropical-forest: #12493B;
+--color-tropical-rainforest : #1C6E59;
+--color-pool-table : #259377;
+--color-mint : #2EB894;
+--color-mermaids-kiss : #43D0AC;
+--color-tadorna-teal : #68D9BC;
+--color-sea-foam : #8DE2CC;
+--color-water-leaf : #B1ECDD;
+--color-minty-fresh : #D6F5ED;
+
+
+/* Typography Headings */
+
+  /* H1 */
+  --font-heading: "Space Grotesk", sans-serif;
+  --text-h1: 48px;
+  --text-h1--line-height: 58px;
+
+  /* H2 */
+  --text-h2: 40px;
+  --text-h2--line-height: 48px;
+
+  /* H3 */
+  --text-h3: 32px;
+  --text-h3--line-height: 38px;
+
+  /* H4 */
+  --text-h4: 28px;
+  --text-h4--line-height: 34px;
+
+  /* H5 */
+  --text-h5: 24px;
+  --text-h5--line-height: 28px;
+
+/* Typography Subtitle */
+
+  /* S1 */
+  --text-s1: 18px;
+  --text-s1--line-height: 28px;
+
+  /* S2 */
+  --text-s2: 16px;
+  --text-s2--line-height: 24px;
+
+/* Typography Body */
+
+  /* B1 */
+  --font-body: "Work Sans", sans-serif;
+  --text-b1: 16px;
+  --text-b1--line-height: 24px;
+  --text-b1--font-weight: 300;
+  --text-b1--letter-spacing: 0px;
+
+  /* B2 */
+  --text-b2: 16px;
+  --text-b2--line-height: 24px;
+  --text-b2--font-weight: 400;
+  --text-b2--letter-spacing: 0px;
+
+  /* B3 */
+  --text-b3: 14px;
+  --text-b3--line-height: 20px;
+  --text-b3--font-weight: 300;
+  --text-b3--letter-spacing: 0px;
+
+  /* B4 */
+  --text-b4: 14px;
+  --text-b4--line-height: 20px;
+  --text-b4--font-weight: 400;
+  --text-b4--letter-spacing: 0px;
+
+/* Typography Caption */
+
+/* C1  */
+--text-c1: 12px;
+--text-c1--line-height: 16px;
+--text-c1--font-weight: 400;
+--text-c1--letter-spacing: 0px;  
+
+/* C2  */
+--text-c2: 12px;
+--text-c2--line-height: 16px;
+--text-c2--font-weight: 300;
+--text-c2--letter-spacing: 0px;  
+
+/* C3  */
+--text-c3: 10px;
+--text-c3--line-height: 14px;
+--text-c3--font-weight: 300;
+--text-c3--letter-spacing: 0px;  
+
+/* Typography Label */
+
+/* L1  */
+--text-l1: 12px;
+--text-l1--line-height: 16px;
+--text-l1--font-weight: 500;
+--text-l1--letter-spacing: 0px;
+
+/* Typography Buttons */
+
+/* B-Giant */
+--text-button-giant: 18px;
+--text-button-giant--line-height: 24px;
+--text-button-giant--font-weight: 500;
+--text-button-giant--letter-spacing: 0px;
+
+/* B-Large */
+--text-button-large: 16px;
+--text-button-large--line-height: 20px;
+--text-button-large--font-weight: 500;
+--text-button-large--letter-spacing: 0px;
+
+/* B-Medium */
+--text-button-medium: 14px;
+--text-button-medium--line-height: 16px;
+--text-button-medium--font-weight: 500;
+--text-button-medium--letter-spacing: 0px;
+
+/* B-Small */
+--text-button-small: 12px;
+--text-button-small--line-height: 16px;
+--text-button-small--font-weight: 500;
+--text-button-small--letter-spacing: 0px;
+
+/* B- Tiny */
+--text-button-tiny: 10px;
+--text-button-tiny--line-height: 12px;
+--text-button-tiny--font-weight: 500;
+--text-button-tiny--letter-spacing: 0px;
+
+}
